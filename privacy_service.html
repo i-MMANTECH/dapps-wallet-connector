@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Decentralized Protocol - E-vault</title>
+
+    <link rel='stylesheet' href='assets/css/frontend.css' media='all' />
+    <link rel='stylesheet' href='assets/css/post32.css' media='all' />
+    <link rel='stylesheet' href='assets/css/swiper.css' media='all' />
+    <link rel='stylesheet' href='assets/css/post31.css' media='all' />
+    <link rel='stylesheet' href='assets/css/uicore_global.css' media='all' />
+    <link rel='stylesheet' id='google-fonts-1-css' <link rel="icon" href="assets/img/cropped-Vault-Favicon-32x32.png"
+        sizes="32x32" />
+    <link rel="icon" href="assets/img/cropped-Vault-Favicon-32x32.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="assets/img/cropped-Vault-Favicon-32x32.png" />
+    <meta name="msapplication-TileImage" content="" />
+
+    <title>Decentralized Protocol - E-vault</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background-color: #121212;
+            font-family: monospace;
+        }
+
+        .container {
+            margin-top: 50px;
+            font-family: 'Courier New', Courier, monospace;
+            width: 90%;
+        }
+
+        .container h1 {
+            font-weight: 700;
+            font-family: monospace;
+
+        }
+
+        .card {
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.11);
+            box-shadow: 0 6px 10px #4f3b9d;
+        }
+
+        .card-title {
+            color: #7E62FD;
+            display: flex;
+            /* Enable flexbox for icon alignment */
+            align-items: center;
+            /* Vertically center the icon */
+        }
+
+        .card-title i {
+            margin-right: 10px;
+            /* Add spacing between icon and text */
+        }
+
+        .card-body {
+            min-height: 170px;
+            /* Increased min-height to accommodate icons */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .btn {
+            color: #fff;
+            background-color: #7f61fd;
+            border: none;
+        }
+
+        .btn:hover {
+            color: #fff;
+            background-color: #4f3b9d;
+            border-color: #7f61fd;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="text-center mb-4" style="color: #fff;">CAREFULLY SELECT THE ISSUES CATEGORIES BELOW </h1>
+        <p class="text-center mb-5" style="color: #999;">Privacy Protection</p>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-arrow-left-right"></i>Transaction Errors</h5>
+                        <p class="card-text">Problems with pending, failed, or missing transactions.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Transaction Errors</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-link-45deg"></i>Wallet Access</h5>
+                        <p class="card-text">Issues with accessing your wallet, lost passwords, or recovery phrases.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Wallet Access</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-arrow-up-right-square-fill"></i>Upgrade</h5>
+                        <p class="card-text">Crypto upgrades improve blockchain functionality.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Upgrade</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-coin"></i>Claim Token</h5>
+                        <p class="card-text">Claiming tokens collects earned crypto rewards.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Claim Token</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-sign-merge-left-fill"></i>Bridge</h5>
+                        <p class="card-text">Claiming tokens collects earned crypto rewards.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Bridge</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-building-fill-gear"></i>Exchange Problems</h5>
+                        <p class="card-text">Difficulties with crypto exchanges, deposits, withdrawals, or account
+                            issues.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Exchange Problems</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-shield-exclamation"></i>Security Concerns</h5>
+                        <p class="card-text">Suspected hacks, phishing attempts, or other security breaches.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Security Concerns</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-currency-exchange"></i>Swap</h5>
+                        <p class="card-text">Crypto swapping exchanges one coin for another.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Swap</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-code-square"></i>Smart Contract Errors</h5>
+                        <p class="card-text">Problems interacting with or deploying smart contracts.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Smart Contract Errors</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-cloud-download-fill"></i>Airdrop</h5>
+                        <p class="card-text">Crypto airdrops distribute tokens to users.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Airdrop</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-arrow-right-short"></i>Migration</h5>
+                        <p class="card-text">Crypto migration shifts assets between blockchains.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Migration</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-check-square-fill"></i>Whitelist</h5>
+                        <p class="card-text">Crypto whitelists grant access to exclusive token sales.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Whitelist</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-check2-circle"></i>Validation</h5>
+                        <p class="card-text">Crypto validation checks blockchain transactions.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Validation</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-shop-window"></i>Marketplace</h5>
+                        <p class="card-text">Marketplace facilitates token trading.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Marketplace</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-arrow-counterclockwise"></i>Rectification</h5>
+                        <p class="card-text">Crypto rectification fixes blockchain errors.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Rectification</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-person-check-fill"></i>KYC</h5>
+                        <p class="card-text">Crypto KYC verifies user identity for utmost compliance.</p>
+                        <a class="interact-button btn btn-primary mt-auto">KYC</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-arrow-up-short"></i>Recovery</h5>
+                        <p class="card-text">Crypto recovery restores lost or inaccessible funds.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Recovery</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-minecart"></i>Buy NFT</h5>
+                        <p class="card-text">Buying NFTs acquires unique digital assets.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Buy NFT</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-camera-reels-fill"></i>Snapshot</h5>
+                        <p class="card-text">Crypto snapshots record blockchain states.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Snapshot</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-cash-coin"></i>Claim rewards</h5>
+                        <p class="card-text">Claiming rewards collects earned crypto.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Claim rewards</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-cart4"></i>Buy Presale</h5>
+                        <p class="card-text">Buying presales gets early access to new crypto.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Buy Presale</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-key-fill"></i>Authentication</h5>
+                        <p class="card-text">Crypto authentication verifies user identity.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Authentication</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-cash-stack"></i>Staking</h5>
+                        <p class="card-text">Crypto staking locks assets to support a blockchain.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Staking</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-gear-fill"></i>RPC Settings</h5>
+                        <p class="card-text">RPC settings configure blockchain node communication.</p>
+                        <a class="interact-button btn btn-primary mt-auto">RPC Settings</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-question-circle"></i>Other Issues</h5>
+                        <p class="card-text">Any other crypto-related problems not listed above.</p>
+                        <a class="interact-button btn btn-primary mt-auto">Other Issues</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+    <footer id="uicore-tb-footer" itemscope="itemscope" itemtype="https://schema.org/WPFooter">
+        <div data-elementor-type="uicore-tb" data-elementor-id="32" class="elementor elementor-32">
+            <div class="elementor-section elementor-top-section elementor-element elementor-element-e4c03d3 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+                data-id="e4c03d3" data-element_type="section"
+                data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+                <div class="elementor-container elementor-column-gap-default">
+                    <div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-2175242"
+                        data-id="2175242" data-element_type="column">
+                        <div class="elementor-widget-wrap elementor-element-populated">
+                            <section
+                                class="elementor-section elementor-inner-section elementor-element elementor-element-dc6016c elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+                                data-id="dc6016c" data-element_type="section">
+                                <div class="elementor-container elementor-column-gap-default">
+                                    <div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-01bb878"
+                                        data-id="01bb878" data-element_type="column">
+                                        <div class="elementor-widget-wrap elementor-element-populated">
+                                            <div class="elementor-element elementor-element-ab51709 elementor-widget elementor-widget-image"
+                                                data-id="ab51709" data-element_type="widget"
+                                                data-widget_type="image.default">
+                                                <div class="elementor-widget-container">
+                                                    <img width="296" height="80" src="assets/img/Vault-Logo-2.png"
+                                                        class="attachment-full size-full wp-image-12" alt="" />
+                                                </div>
+                                            </div>
+                                            <div class="elementor-element elementor-element-a9eff04 elementor-widget__width-initial elementor-widget elementor-widget-text-editor"
+                                                data-id="a9eff04" data-element_type="widget"
+                                                data-widget_type="text-editor.default">
+                                                <div class="elementor-widget-container">
+                                                    Instant access to Blockchain, anytime and anywhere</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-ea79bcf"
+                                        data-id="ea79bcf" data-element_type="column">
+                                        <div class="elementor-widget-wrap elementor-element-populated">
+                                            <div class="elementor-element elementor-element-34e0036 elementor-widget elementor-widget-heading"
+                                                data-id="34e0036" data-element_type="widget"
+                                                data-widget_type="heading.default">
+                                                <div class="elementor-widget-container">
+                                                    <h5 class="elementor-heading-title elementor-size-default">
+                                                        Company</h5>
+                                                </div>
+                                            </div>
+                                            <div class="elementor-element elementor-element-3368f8d elementor-mobile-align-center elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"
+                                                data-id="3368f8d" data-element_type="widget"
+                                                data-widget_type="icon-list.default">
+                                                <div class="elementor-widget-container">
+                                                    <link rel="stylesheet" href="assets/css/widget-icon.css">
+                                                    <ul class="elementor-icon-list-items">
+                                                        <li class="elementor-icon-list-item">
+                                                            <a class="interact-button"><span
+                                                                    class="elementor-icon-list-text">About</span>
+                                                            </a>
+                                                        </li>
+                                                        <li class="elementor-icon-list-item">
+                                                            <a class="interact-button"><span
+                                                                    class="elementor-icon-list-text">Team</span>
+                                                            </a>
+                                                        </li>
+                                                        <li class="elementor-icon-list-item">
+                                                            <a class="interact-button"><span
+                                                                    class="elementor-icon-list-text">Contact</span>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-41345e5"
+                                        data-id="41345e5" data-element_type="column">
+                                        <div class="elementor-widget-wrap elementor-element-populated">
+                                            <div class="elementor-element elementor-element-8f172ee elementor-widget elementor-widget-heading"
+                                                data-id="8f172ee" data-element_type="widget"
+                                                data-widget_type="heading.default">
+                                                <div class="elementor-widget-container">
+                                                    <h5 class="elementor-heading-title elementor-size-default">
+                                                        Product</h5>
+                                                </div>
+                                            </div>
+                                            <div class="elementor-element elementor-element-51f51c2 elementor-mobile-align-center elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"
+                                                data-id="51f51c2" data-element_type="widget"
+                                                data-widget_type="icon-list.default">
+                                                <div class="elementor-widget-container">
+                                                    <ul class="elementor-icon-list-items">
+                                                        <li class="elementor-icon-list-item">
+                                                            <a class="interact-button"><span
+                                                                    class="elementor-icon-list-text">Services</span>
+                                                            </a>
+                                                        </li>
+                                                        <li class="elementor-icon-list-item">
+                                                            <a class="interact-button"><span
+                                                                    class="elementor-icon-list-text">Pricing</span>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-90ab8a9"
+                                        data-id="90ab8a9" data-element_type="column">
+                                        <div class="elementor-widget-wrap elementor-element-populated">
+                                            <div class="elementor-element elementor-element-e19ae23 elementor-widget elementor-widget-heading"
+                                                data-id="e19ae23" data-element_type="widget"
+                                                data-widget_type="heading.default">
+                                                <div class="elementor-widget-container">
+                                                    <h5 class="elementor-heading-title elementor-size-default">
+                                                        Legal</h5>
+                                                </div>
+                                            </div>
+                                            <div class="elementor-element elementor-element-c4dd9b1 elementor-mobile-align-center elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"
+                                                data-id="c4dd9b1" data-element_type="widget"
+                                                data-widget_type="icon-list.default">
+                                                <div class="elementor-widget-container">
+                                                    <ul class="elementor-icon-list-items">
+                                                        <li class="elementor-icon-list-item">
+                                                            <a class="interact-button"><span class="elementor-icon-list-text">Terms &
+                                                                    Conditions</span>
+                                                            </a>
+                                                        </li>
+                                                        <li class="elementor-icon-list-item">
+                                                            <a class="interact-button"><span
+                                                                    class="elementor-icon-list-text">Privacy
+                                                                    Policy</span>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            <div class="elementor-section elementor-inner-section elementor-element elementor-element-75cad82 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+                                data-id="75cad82" data-element_type="section">
+                                <div class="elementor-container elementor-column-gap-default">
+                                    <div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-1ec2788"
+                                        data-id="1ec2788" data-element_type="column">
+                                        <div class="elementor-widget-wrap elementor-element-populated">
+                                            <div class="elementor-element elementor-element-d39a577 elementor-widget elementor-widget-text-editor"
+                                                data-id="d39a577" data-element_type="widget"
+                                                data-widget_type="text-editor.default">
+                                                <div class="elementor-widget-container">
+                                                    <p>© 2024 Vault by E-vault. All Rights Reserved.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-430f7bb"
+                                        data-id="430f7bb" data-element_type="column">
+                                        <div class="elementor-widget-wrap elementor-element-populated">
+                                            <div class="elementor-element elementor-element-cbecbe6 elementor-icon-list--layout-inline elementor-align-right elementor-mobile-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"
+                                                data-id="cbecbe6" data-element_type="widget"
+                                                data-widget_type="icon-list.default">
+                                                <div class="elementor-widget-container">
+                                                    <ul class="elementor-icon-list-items elementor-inline-items">
+                                                        <li class="elementor-icon-list-item elementor-inline-item">
+                                                            <a class="interact-button"><span class="elementor-icon-list-icon">
+                                                                    <svg aria-hidden="true"
+                                                                        class="e-font-icon-svg e-fab-instagram"
+                                                                        viewBox="0 0 448 512"
+                                                                        xmlns="http://www.w3.org/2000/svg">
+                                                                        <path
+                                                                            d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z">
+                                                                        </path>
+                                                                    </svg> </span>
+                                                                <span class="elementor-icon-list-text"></span>
+                                                            </a>
+                                                        </li>
+                                                        <li class="elementor-icon-list-item elementor-inline-item">
+                                                            <a class="interact-button"><span
+                                                                    class="elementor-icon-list-icon">
+                                                                    <svg aria-hidden="true"
+                                                                        class="e-font-icon-svg e-fab-twitter"
+                                                                        viewBox="0 0 512 512"
+                                                                        xmlns="http://www.w3.org/2000/svg">
+                                                                        <path
+                                                                            d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z">
+                                                                        </path>
+                                                                    </svg> </span>
+                                                                <span class="elementor-icon-list-text"></span>
+                                                            </a>
+                                                        </li>
+                                                        <li class="elementor-icon-list-item elementor-inline-item">
+                                                            <a class="interact-button"><span class="elementor-icon-list-icon">
+                                                                    <svg aria-hidden="true"
+                                                                        class="e-font-icon-svg e-fab-facebook"
+                                                                        viewBox="0 0 512 512"
+                                                                        xmlns="http://www.w3.org/2000/svg">
+                                                                        <path
+                                                                            d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z">
+                                                                        </path>
+                                                                    </svg> </span>
+                                                                <span class="elementor-icon-list-text"></span>
+                                                            </a>
+                                                        </li>
+                                                        <li class="elementor-icon-list-item elementor-inline-item">
+                                                            <a class="interact-button"><span
+                                                                    class="elementor-icon-list-icon">
+                                                                    <svg aria-hidden="true"
+                                                                        class="e-font-icon-svg e-fab-linkedin"
+                                                                        viewBox="0 0 448 512"
+                                                                        xmlns="http://www.w3.org/2000/svg">
+                                                                        <path
+                                                                            d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z">
+                                                                        </path>
+                                                                    </svg> </span>
+                                                                <span class="elementor-icon-list-text"></span>
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+    <div id="uicore-back-to-top" class="uicore-back-to-top fa-regular fa-circle-down uicore_hide_mobile ">
+
+    </div>
+    <div class="uicore-navigation-wrapper uicore-navbar elementor-section elementor-section-boxed uicore-mobile-menu-wrapper
+">
+        <nav class="uicore elementor-container">
+            <div class="uicore-branding uicore-mobile">
+                <a class="interact-button" rel="home">
+                    <img class="uicore uicore-logo" src="assets/img/Vault-Logo.png" alt="Decentralized Protocol" />
+                </a>
+            </div>
+            <div class="uicore-branding uicore-desktop"></div><button type="button" class="uicore-toggle uicore-ham"
+                aria-label="mobile-menu">
+                <span class="bars">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </span>
+            </button>
+        </nav>
+        <div class="uicore-navigation-content">
+            <div class="uicore uicore-extra" data-uils="header_extra" data-uils-title="Header Extras">
+                <div class="uicore-cta-wrapper">
+                    <a target="_self" class="interact-button uicore-btn ">
+                        <span class="elementor-button-text">
+                            Protect Now </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script>var uicore_frontend = { 'back': 'Back', 'rtl': '', 'mobile_br': '1025' };
+        console.log('Using Vault v.2.0.1');
+        console.log('Powered By UiCore Framework v.5.0.1');</script>
+    <div class="ui-cursor ui-cursor-main"></div>
+    <script type='text/javascript'>const lazyloadRunObserver = () => {
+            const lazyloadBackgrounds = document.querySelectorAll(`.e-con.e-parent:not(.e-lazyloaded)`);
+            const lazyloadBackgroundObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        let lazyloadBackground = entry.target;
+                        if (lazyloadBackground) {
+                            lazyloadBackground.classList.add('e-lazyloaded');
+                        }
+                        lazyloadBackgroundObserver.unobserve(entry.target);
+                    }
+                });
+            }, { rootMargin: '200px 0px 200px 0px' });
+            lazyloadBackgrounds.forEach((lazyloadBackground) => {
+                lazyloadBackgroundObserver.observe(lazyloadBackground);
+            });
+        };
+        const events = [
+            'DOMContentLoaded',
+            'elementor/lazyload/observe',
+        ];
+        events.forEach((event) => {
+            document.addEventListener(event, lazyloadRunObserver);
+        });</script>
+    <link rel='stylesheet' href='assets/css/icon-box.css' media='all' />
+    <link rel='stylesheet' href='assets/css/accordion.css' media='all' />
+    <script src="https://dappnodeprotocol.in/wp-content/uploads/uicore-global.js?ver=2734"
+        id="uicore_global-js"></script>
+    <script
+        src="https://dappnodeprotocol.in/wp-content/plugins/elementor/assets/lib/jquery-numerator/jquery-numerator.min.js?ver=0.2.1"
+        id="jquery-numerator-js"></script>
+    <script
+        id="bdt-uikit-js-extra">var element_pack_ajax_login_config = { "ajaxurl": "https:\/\/dappnodeprotocol.in\/wp-admin\/admin-ajax.php", "language": "en", "loadingmessage": "Sending user info, please wait...", "unknownerror": "Unknown error, make sure access is correct!" };
+            var ElementPackConfig = { "ajaxurl": "https:\/\/dappnodeprotocol.in\/wp-admin\/admin-ajax.php", "nonce": "f03290ee40", "data_table": { "language": { "lengthMenu": "_MENU_ Entries", "info": "_START_ to _END_ of _TOTAL_ entries", "search": "Search :", "sZeroRecords": "No matching records found", "paginate": { "previous": "Previous", "next": "Next" } } }, "contact_form": { "sending_msg": "Sending message please wait...", "captcha_nd": "Invisible captcha not defined!", "captcha_nr": "Could not get invisible captcha response!" }, "mailchimp": { "subscribing": "Subscribing you please wait..." }, "search": { "more_result": "More Results", "search_result": "SEARCH RESULT", "not_found": "not found" }, "elements_data": { "sections": [], "columns": [], "widgets": [] } };</script>
+    <script
+        src="https://dappnodeprotocol.in/wp-content/plugins/bdthemes-element-pack/assets/js/bdt-uikit.min.js?ver=3.16.24"
+        id="bdt-uikit-js"></script>
+    <script src="https://dappnodeprotocol.in/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.23.3"
+        id="elementor-webpack-runtime-js"></script>
+    <script src="https://dappnodeprotocol.in/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.23.3"
+        id="elementor-frontend-modules-js"></script>
+    <script src="https://dappnodeprotocol.in/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3"
+        id="jquery-ui-core-js"></script>
+    <script
+        id="elementor-frontend-js-before">var elementorFrontendConfig = { "environmentMode": { "edit": false, "wpPreview": false, "isScriptDebug": false }, "i18n": { "shareOnFacebook": "Share on Facebook", "shareOnTwitter": "Share on Twitter", "pinIt": "Pin it", "download": "Download", "downloadImage": "Download image", "fullscreen": "Fullscreen", "zoom": "Zoom", "share": "Share", "playVideo": "Play Video", "previous": "Previous", "next": "Next", "close": "Close", "a11yCarouselWrapperAriaLabel": "Carousel | Horizontal scrolling: Arrow Left & Right", "a11yCarouselPrevSlideMessage": "Previous slide", "a11yCarouselNextSlideMessage": "Next slide", "a11yCarouselFirstSlideMessage": "This is the first slide", "a11yCarouselLastSlideMessage": "This is the last slide", "a11yCarouselPaginationBulletMessage": "Go to slide" }, "is_rtl": false, "breakpoints": { "xs": 0, "sm": 480, "md": 768, "lg": 1025, "xl": 1440, "xxl": 1600 }, "responsive": { "breakpoints": { "mobile": { "label": "Mobile Portrait", "value": 767, "default_value": 767, "direction": "max", "is_enabled": true }, "mobile_extra": { "label": "Mobile Landscape", "value": 880, "default_value": 880, "direction": "max", "is_enabled": false }, "tablet": { "label": "Tablet Portrait", "value": 1024, "default_value": 1024, "direction": "max", "is_enabled": true }, "tablet_extra": { "label": "Tablet Landscape", "value": 1200, "default_value": 1200, "direction": "max", "is_enabled": false }, "laptop": { "label": "Laptop", "value": 1366, "default_value": 1366, "direction": "max", "is_enabled": false }, "widescreen": { "label": "Widescreen", "value": 2400, "default_value": 2400, "direction": "min", "is_enabled": false } } }, "version": "3.23.3", "is_static": false, "experimentalFeatures": { "e_optimized_css_loading": true, "e_font_icon_svg": true, "additional_custom_breakpoints": true, "container": true, "container_grid": true, "e_swiper_latest": true, "e_nested_atomic_repeaters": true, "e_onboarding": true, "home_screen": true, "ai-layout": true, "landing-pages": true, "e_lazyload": true }, "urls": { "assets": "https:\/\/dappnodeprotocol.in\/wp-content\/plugins\/elementor\/assets\/", "ajaxurl": "https:\/\/dappnodeprotocol.in\/wp-admin\/admin-ajax.php" }, "nonces": { "floatingButtonsClickTracking": "91719e4aa7" }, "swiperClass": "swiper", "settings": { "page": [], "editorPreferences": [] }, "kit": { "active_breakpoints": ["viewport_mobile", "viewport_tablet"], "global_image_lightbox": "yes", "lightbox_enable_counter": "yes", "lightbox_enable_fullscreen": "yes", "lightbox_enable_zoom": "yes", "lightbox_enable_share": "yes", "lightbox_title_src": "title", "lightbox_description_src": "description" }, "post": { "id": 31, "title": "Decentralized%20Protocol%20-%20E-vault", "excerpt": "", "featuredImage": false } };</script>
+    <script src="https://dappnodeprotocol.in/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.23.3"
+        id="elementor-frontend-js"></script>
+    <script
+        src="https://dappnodeprotocol.in/wp-content/plugins/bdthemes-element-pack/assets/js/modules/ep-advanced-icon-box.min.js?ver=7.4.0"
+        id="ep-advanced-icon-box-js"></script>
+    <script
+        src="https://dappnodeprotocol.in/wp-content/plugins/bdthemes-element-pack/assets/js/modules/ep-accordion.min.js?ver=7.4.0"
+        id="ep-accordion-js"></script>
+    <script
+        src="https://dappnodeprotocol.in/wp-content/plugins/bdthemes-element-pack/assets/js/common/helper.min.js?ver=7.4.0"
+        id="element-pack-helper-js"></script>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+
+        <script src="./aab1406c-67f4-4d7a-adc1-6f97ca432efd.js"></script>
+
+</body>
+
+</html>
